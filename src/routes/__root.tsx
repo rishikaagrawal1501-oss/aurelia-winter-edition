@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Aurelia-winter-edition" },
+      { name: "description", content: "Aura Commerce is a premium, interactive e-commerce platform designed to elevate the online shopping experience and drive sales." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Aurelia-winter-edition" },
+      { property: "og:description", content: "Aura Commerce is a premium, interactive e-commerce platform designed to elevate the online shopping experience and drive sales." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Aurelia-winter-edition" },
+      { name: "twitter:description", content: "Aura Commerce is a premium, interactive e-commerce platform designed to elevate the online shopping experience and drive sales." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/01090d81-d4e7-40d0-b2fb-0b69840dbe61/id-preview-783fbe58--16b128f4-75b0-46bb-97a3-7356efd2ad72.lovable.app-1780730440781.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/01090d81-d4e7-40d0-b2fb-0b69840dbe61/id-preview-783fbe58--16b128f4-75b0-46bb-97a3-7356efd2ad72.lovable.app-1780730440781.png" },
     ],
     links: [
       {
